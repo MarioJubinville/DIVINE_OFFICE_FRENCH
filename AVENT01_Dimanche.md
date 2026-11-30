@@ -75,7 +75,7 @@ Car il est le Dieu qui revient.
 
 ### Psaume : 1
 
-Antienne : *Le jour du Christ est proche : purifions-nous, portons un fruit de justice à la gloire du Père*
+Antienne : *Le jour du Christ est proche : purifions-nous, portons un fruit de justice à la gloire du Père.*
 
 1 Heureux est l’homme  
    qui n’entre pas au conseil des méchants, +  
@@ -179,9 +179,7 @@ Antienne : *J’ai entendu ton cri, je viens te délivrer, dit le Seigneur.*
 V/ Levez la tête et regardez :  
 notre Sauveur est proche.
 
-### Lecture : Réquisitoire du prophète contre son peuple
-
-_(Is 1, 1-18)_
+### Lecture : Réquisitoire du prophète contre son peuple (Is 1, 1-18)
 
 01 VISION D’ISAÏE, fils d’Amots, – ce qu’il a vu au sujet de Juda et de Jérusalem, au temps d’Ozias, de Yotam, d’Acaz et d’Ézékias, rois de Juda.  
 02 Cieux, écoutez ; terre, prête l’oreille, car le Seigneur a parlé. J’ai fait grandir des enfants, je les ai élevés, mais ils se sont révoltés contre moi.  
@@ -223,9 +221,9 @@ Le plus souvent, en effet, tout ce qui concerne notre Seigneur Jésus Christ est
 
 Dans le premier avènement, il est enveloppé de langes dans la crèche ; dans le second, il est revêtu de lumière comme d’un manteau. Dans le premier, il a subi la croix, ayant méprisé la honte ; dans le second, il viendra escorté par l’armée des anges, en triomphateur.
 
-Nous ne nous arrêtons pas au premier avènement : nous attendons aussi le second. Comme nous avons dit, lors du premier : _Béni soit celui qui vient au nom du Seigneur_, nous le répéterons encore pour le second ; en accourant avec les anges à la rencontre du Seigneur, nous lui dirons en l’adorant : _Béni soit celui qui vient au nom du Seigneur_.
+Nous ne nous arrêtons pas au premier avènement : nous attendons aussi le second. Comme nous avons dit, lors du premier : _Béni soit celui qui vient au nom du Seigneur_, nous le répéterons encore pour le second ; en accourant avec les anges à la rencontre du Seigneur, nous lui dirons en l’adorant : _Béni soit celui qui vient au nom du Seigneur.
 
-Le Sauveur ne viendra pas pour être jugé de nouveau, mais pour juger ceux qui l’ont traduit en jugement. Lui qui a gardé le silence lors du premier jugement, il rappellera leur crime aux misérables qui ont osé le mettre en croix, en disant : _Voilà ce que tu as fait, et j’ai gardé le silence_. Alors il est venu selon le dessein de miséricorde et il enseignait les hommes par persuasion. Mais, lors du second avènement, ils seront contraints de reconnaître sa royauté.
+Le Sauveur ne viendra pas pour être jugé de nouveau, mais pour juger ceux qui l’ont traduit en jugement. Lui qui a gardé le silence lors du premier jugement, il rappellera leur crime aux misérables qui ont osé le mettre en croix, en disant : _Voilà ce que tu as fait, et j’ai gardé le silence. Alors il est venu selon le dessein de miséricorde et il enseignait les hommes par persuasion. Mais, lors du second avènement, ils seront contraints de reconnaître sa royauté.
 
 Le prophète Malachie a parlé des deux avènements. _Soudain viendra dans son Temple le Seigneur que vous cherchez_. Voilà pour le premier.
 
