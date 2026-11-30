@@ -1,5 +1,391 @@
 # Office Divin – dimanche 29 novembre 2026
 
+
+## AVENT - DIMANCHE I - Vêpres de la Soirée
+
+Introduction
+V/ Dieu, viens à mon aide,
+
+R/ Seigneur, à notre secours.
+
+Gloire au Père, et au Fils et au Saint-Esprit,
+
+au Dieu qui est, qui était et qui vient,
+
+pour les siècles des siècles.
+
+Amen. (Alléluia.)
+
+### Hymne : Toi qui viens pour tout sauver
+Cl. Rozier
+
+Toi qui viens pour tout sauver,
+L’univers périt sans toi ;
+Fais pleuvoir sur lui ta joie,
+Toi qui viens pour tout sauver.
+
+Viens sauver tes fils perdus,
+Dispersés, mourant de froid ;
+Dieu qui fus un jour en croix,
+Viens sauver tes fils perdus.
+
+Viens offrir encore ton pain
+Et ton vin aux miséreux ;
+Pour qu’ils voient le don de Dieu,
+Viens offrir encore ton pain.
+
+Toi qui viens pour tout sauver,
+Fais lever enfin le jour
+De la paix dans ton amour,
+Toi qui viens pour tout sauver.
+
+### Psaume : 140
+Antienne :
+
+Annoncez à tous les peuples : Voici notre Dieu ; il vient nous sauver !
+
+1 Seigneur, je t’appelle : accours vers moi !
+Écoute mon appel quand je crie vers toi !
+2 Que ma prière devant toi s’élève comme un encens,
+et mes mains, comme l’offrande du soir.
+
+3 Mets une garde à mes lèvres, Seigneur,
+veille au seuil de ma bouche.
+4 Ne laisse pas mon cœur pencher vers le mal
+ni devenir complice des hommes malfaisants.
+
+Jamais je ne goûterai leurs plaisirs :
+5 que le juste me reprenne et me corrige avec bonté.
+Que leurs parfums, ni leurs poisons, ne touchent ma tête !
+Ils font du mal : je me tiens en prière.
+
+6 Voici leurs juges précipités contre le roc,
+eux qui prenaient plaisir à m’entendre dire :
+7 « Comme un sol qu’on retourne et défonce,
+nos os sont dispersés à la gueule des enfers ! »
+
+8 Je regarde vers toi, Seigneur, mon Maître ;
+tu es mon refuge : épargne ma vie !
+9 Garde-moi du filet qui m’est tendu,
+des embûches qu’ont dressées les malfaisants.
+[10]
+
+Gloire au Père, …
+
+Antienne :
+
+Annoncez à tous les peuples : Voici notre Dieu ; il vient nous sauver !
+
+### Psaume : 141
+Antienne :
+
+Le Seigneur viendra, accompagné de tous les justes : on verra, ce jour-là, une grande lumière.
+
+2 À pleine voix, je crie vers le Seigneur !
+À pleine voix, je supplie le Seigneur !
+3 Je répands devant lui ma plainte,
+devant lui, je dis ma détresse.
+
+4 Lorsque le souffle me manque,
+toi, tu sais mon chemin. *
+Sur le sentier où j’avance,
+un piège m’est tendu.
+
+5 Regarde à mes côtés, et vois :
+personne qui me connaisse ! *
+Pour moi, il n’est plus de refuge :
+personne qui pense à moi !
+
+6 J’ai crié vers toi, Seigneur ! *
+J’ai dit : « Tu es mon abri,
+ma part, sur la terre des vivants. »
+
+7 Sois attentif à mes appels :
+je suis réduit à rien ; *
+délivre-moi de ceux qui me poursuivent :
+ils sont plus forts que moi.
+
+8 Tire-moi de la prison où je suis,
+que je rende grâce à ton nom. *
+Autour de moi, les justes feront cercle
+pour le bien que tu m’as fait.
+
+Gloire au Père, …
+
+Antienne :
+
+Le Seigneur viendra, accompagné de tous les justes : on verra, ce jour-là, une grande lumière.
+
+### Psaume : CANTIQUE (Ph 2)
+Antienne :
+
+Il viendra, le Seigneur notre Dieu, et toute chair verra sa puissance.
+
+6 Le Christ Jésus, +
+ayant la condition de Dieu,
+ne retint pas jalousement
+le rang qui l’égalait à Dieu.
+7 Mais il s’est anéanti,
+prenant la condition de serviteur.
+
+Devenu semblable aux hommes, +
+reconnu homme à son aspect,
+8 il s’est abaissé,
+devenant obéissant jusqu’à la mort,
+et la mort de la croix.
+
+9 C’est pourquoi Dieu l’a exalté : *
+il l’a doté du Nom
+qui est au-dessus de tout nom,
+
+10 afin qu’au nom de Jésus
+tout genou fléchisse *
+au ciel, sur terre et aux enfers,
+
+11  et que toute langue proclame :
+« Jésus Christ est Seigneur » *
+à la gloire de Dieu le Père.
+
+Gloire au Père, …
+
+Antienne :
+
+Il viendra, le Seigneur notre Dieu, et toute chair verra sa puissance.
+
+### Parole de Dieu : 1 Th 5, 23-24
+Que le Dieu de la paix lui-même vous sanctifie tout entiers, et qu’il garde parfaits et sans reproche votre esprit, votre âme et votre corps, pour la venue de notre Seigneur Jésus Christ. Il est fidèle, le Dieu qui vous appelle : tout cela, il l’accomplira.
+
+Répons
+R/ Que l’univers chante et crie de joie :
+
+Car le Seigneur vient.
+V/ Je vis un ciel nouveau, une nouvelle terre :
+plus de pleurs, plus de cris, plus de peines. *
+
+V/ Dieu aura sa demeure parmi nous ;
+nous serons son peuple et lui, Dieu, sera avec nous. *
+
+V/ Nous ne chercherons plus l’éclat du soleil :
+la gloire de Dieu nous illuminera. *
+
+Gloire au Père et au Fils et au Saint-Esprit. R/
+
+### Cantique de Marie : Lc 1
+Antienne :
+
+Voici le Seigneur : il arrive de loin ; l’éclat de son nom couvre la terre.
+
+47 Mon âme exalte le Seigneur,
+exulte mon esprit en Dieu, mon Sauveur !
+
+48 Il s’est penché sur son humble servante ;
+désormais, tous les âges me diront bienheureuse.
+
+49 Le Puissant fit pour moi des merveilles ;
+Saint est son nom !
+
+50 Son amour s’étend d’âge en âge
+sur ceux qui le craignent ;
+
+51 Déployant la force de son bras,
+il disperse les superbes.
+
+52 Il renverse les puissants de leurs trônes,
+il élève les humbles.
+
+53 Il comble de biens les affamés,
+renvoie les riches les mains vides.
+
+54 Il relève Israël, son serviteur,
+il se souvient de son amour,
+
+55 de la promesse faite à nos pères,
+en faveur d’Abraham et de sa race, à jamais.
+
+Gloire au Père, …
+
+Antienne :
+
+Voici le Seigneur : il arrive de loin ; l’éclat de son nom couvre la terre.
+
+### Intercession
+Levons les yeux vers celui qui vient et, joyeux d’attendre son jour, demandons-lui d’accomplir sa promesse :
+
+R/
+
+Viens, Seigneur, ne tarde plus !
+
+Toi qui étais avant tous les temps, toi qui seras au-delà des siècles,
+— emplis de ta présence chaque instant de nos vies.
+
+À toi le monde et tous ses habitants :
+— sauve les hommes que tes mains ont façonnés.
+
+Tu as voulu connaître notre existence vouée à la souffrance et que brise la mort,
+— libère l’humanité de tout ce qui la tient captive.
+
+Tu es venu pour que nous ayons la vie en plénitude,
+— donne-nous de nous hâter à ta rencontre.
+
+Tu veux faire des hommes l’unique peuple de Dieu,
+— rassemble tous ceux qui attendent de voir ton visage.
+
+### Oraison
+Donne à tes fidèles, Dieu tout-puissant, d’aller avec courage sur les chemins de la justice à la rencontre du Seigneur, pour qu’ils soient appelés, lors du jugement, à entrer en possession du Royaume des cieux.
+
+## Office des Complies
+
+### Introduction
+
+V/ Dieu, viens à mon aide,  
+  
+R/ Seigneur, à notre secours.
+
+Gloire au Père, et au Fils et au Saint-Esprit,  
+  
+au Dieu qui est, qui était et qui vient,  
+  
+pour les siècles des siècles.  
+  
+Amen. (Alléluia.)
+
+### Hymne : Ferme mes yeux pour revoir tes merveilles
+
+**J.F Frié**
+
+Ferme mes yeux pour revoir tes merveilles
+en ce moment que le jour fuit !
+Allume dans la nuit
+une clarté nouvelle !
+
+Que le silence alentour me console
+de la faiblesse de ma foi,
+puisque j’écoute en moi
+résonner ta parole !
+
+Jusqu’à demain, si se lève l’aurore,
+je t’abandonne mon esprit !
+Ta grâce me suffit,  
+c’est elle que j’implore.
+
+### Psaume : 4
+
+Antienne :
+
+Fais lever sur nous la lumière de ta face.
+
+2 Quand je crie, réponds-moi,  
+Dieu, ma justice !
+
+Toi qui me libères dans la détresse,  
+pitié pour moi, écoute ma prière !
+
+3 Fils des hommes,  
+jusqu’où irez-vous dans l’insulte à ma gloire, *  
+l’amour du néant et la course au mensonge ?
+
+4 Sachez que le Seigneur a mis à part son fidèle,  
+le Seigneur entend quand je crie vers lui.
+
+5 Mais vous, tremblez, ne péchez pas ;  
+réfléchissez dans le secret, faites silence.
+
+6 Offrez les offrandes justes  
+et faites confiance au Seigneur.
+
+7 Beaucoup demandent :  
+« Qui nous fera voir le bonheur ? » *  
+Sur nous, Seigneur, que s’illumine ton visage !
+
+8 Tu mets dans mon cœur plus de joie  
+que toutes leurs vendanges et leurs moissons.
+
+9 Dans la paix moi aussi, je me couche et je dors, *  
+car tu me donnes d’habiter, Seigneur,  
+seul, dans la confiance.
+
+Gloire au Père, …
+
+Antienne :
+
+Fais lever sur nous la lumière de ta face.
+
+### Psaume : 133
+
+Antienne :
+
+Les ténèbres s’en vont, déjà brille la vraie lumière.
+
+1 Vous tous, bénissez le Seigneur,  
+vous qui servez le Seigneur,  
+qui veillez dans la maison du Seigneur  
+au long des nuits.
+
+2 Levez les mains vers le sanctuaire,  
+et bénissez le Seigneur.  
+3 Que le Seigneur te bénisse de Sion,  
+lui qui a fait le ciel et la terre !
+
+Gloire au Père, …
+
+Antienne :
+
+Les ténèbres s’en vont, déjà brille la vraie lumière.
+
+### Parole de Dieu : Dt 6, 4-8a
+
+Écoute, Israël : le Seigneur notre Dieu est l’Unique. Tu aimeras le Seigneur ton Dieu de tout ton cœur, de toute ton âme et de toute ta force. Ces commandements que je te donne aujourd’hui resteront gravés dans ton cœur. Tu les rediras à tes fils, tu les répéteras sans cesse, à la maison ou en voyage, que tu sois couché ou que tu sois levé.
+
+### Répons
+
+R/ En tes mains, Seigneur, je remets mon esprit.
+
+V/ Tu es le Dieu fidèle qui garde son Alliance. R/
+
+Gloire au Père et au Fils et au Saint-Esprit. R/
+
+### Cantique de Syméon : Lc 2
+
+Antienne :
+
+Avant de connaître la mort, tu verras le Christ, ton Sauveur.
+
+29 Maintenant, ô Maître souverain, +  
+tu peux laisser ton serviteur s’en aller  
+en paix, selon ta parole.
+
+30 Car mes yeux ont vu le salut  
+31 que tu préparais à la face des peuples :
+
+32 lumière qui se révèle aux nations  
+et donne gloire à ton peuple Israël.
+
+Gloire au Père, …
+
+Antienne :
+
+Avant de connaître la mort, tu verras le Christ, ton Sauveur.
+
+### Oraison
+
+Dieu éternel, tu as écouté la prière de ton Christ, et tu l’as délivré de la mort ; ne permets pas que nos cœurs se troublent, rassure-nous dans notre nuit, comble-nous de ta joie, et nous attendrons dans le silence et la paix que se lève sur nous la lumière de la Résurrection. Par Jésus, le Christ, notre Seigneur. Amen.
+
+### Bénédiction
+
+Que le Seigneur nous bénisse,  
+qu’il nous accorde une nuit tranquille  
+et nous garde dans la paix. Amen.
+
+### Hymne : Sous l’abri de ta miséricorde
+
+Sous l’abri de ta miséricorde,  
+nous nous réfugions, Sainte Mère de Dieu.  
+Ne méprise pas nos prières  
+quand nous sommes dans l’épreuve,  
+mais de tous les dangers  
+délivre-nous toujours,  
+Vierge glorieuse, Vierge bienheureuse.
+
 ## Sommaire
 
 1. [Office des Lectures](#office-des-lectures)
